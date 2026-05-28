@@ -81,12 +81,3 @@ Private project built for a client. Not for redistribution.
 ## Author
 
 Built by Surya Prakash Jha — Robotics Mentor and STEM Trainer 
-```
-
----
-
-**Tips before publishing:**
-
-- Replace "Coming soon" under Screenshots once you have APK screenshots
-- Update the Author section with your actual GitHub profile link if you want
-- Add a `LICENSE` file if the client later wants it open sourced
